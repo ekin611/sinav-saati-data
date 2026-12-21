@@ -4,7 +4,7 @@
     "name": "TYT",
     "dates": [
       { "date": "20.06.2026", "isEstimated": false },
-      { "date": "19.06.2027", "isEstimated": true }
+      { "date": "19.06.2027", "isEstimated": false }
     ]
   },
   {
@@ -12,7 +12,7 @@
     "name": "AYT",
     "dates": [
       { "date": "21.06.2026", "isEstimated": false },
-      { "date": "20.06.2027", "isEstimated": true }
+      { "date": "20.06.2027", "isEstimated": false }
     ]
   },
   {
@@ -20,7 +20,7 @@
     "name": "LGS",
     "dates": [
       { "date": "13.06.2026", "isEstimated": false },
-      { "date": "05.06.2027", "isEstimated": true }
+      { "date": "13.06.2027", "isEstimated": false }
     ]
   },
   {
@@ -28,7 +28,7 @@
     "name": "DGS",
     "dates": [
       { "date": "19.07.2026", "isEstimated": false },
-      { "date": "18.07.2027", "isEstimated": true }
+      { "date": "18.07.2027", "isEstimated": false }
     ]
   },
   {
@@ -36,7 +36,7 @@
     "name": "KPSS Ortaöğretim",
     "dates": [
       { "date": "25.10.2026", "isEstimated": false },
-      { "date": "24.10.2027", "isEstimated": true }
+      { "date": "22.10.2028", "isEstimated": true }
     ]
   },
   {
@@ -44,7 +44,7 @@
     "name": "KPSS Ön Lisans",
     "dates": [
       { "date": "04.10.2026", "isEstimated": false },
-      { "date": "03.10.2027", "isEstimated": true }
+      { "date": "01.10.2028", "isEstimated": true }
     ]
   },
   {
@@ -52,7 +52,7 @@
     "name": "KPSS Lisans GY-GK",
     "dates": [
       { "date": "06.09.2026", "isEstimated": false },
-      { "date": "05.09.2027", "isEstimated": true }
+      { "date": "12.09.2027", "isEstimated": false }
     ]
   },
   {
@@ -60,7 +60,7 @@
     "name": "KPSS Lisans Alan",
     "dates": [
       { "date": "12.09.2026", "isEstimated": false },
-      { "date": "11.09.2027", "isEstimated": true }
+      { "date": "18.09.2027", "isEstimated": false }
     ]
   }
 ]
